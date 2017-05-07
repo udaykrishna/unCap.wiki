@@ -13,4 +13,4 @@ The tool is a semi-command line tool that can be used to import credentials from
 **warning: the tool works and is just released for time being. and could be a little annoying to use !!**
 
 ## [Download Excel import tool - windows](https://github.com/udaykrishna/unCap/releases/download/1.0.0/excel_importer.exe)
-## [Download Excel import tool - mac/linux read this](https://github.com/udaykrishna/unCap/tree/tools/excel_importer)
+## [Download Excel import tool - mac/linux read this](https://github.com/udaykrishna/unCap/tree/tools/excel_importer#usage-instructions-for-mac-or-linux)
