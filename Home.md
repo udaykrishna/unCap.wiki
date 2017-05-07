@@ -4,8 +4,9 @@ unCap is a login client for BPHC Cyberoam that automatically logins users into a
 
 ## Index
 - [usage guidelines](https://github.com/udaykrishna/unCap/wiki/Usage-guide-lines)
+- [Excel Importer](https://github.com/udaykrishna/unCap/wiki/Excel-Importer---Basic)
 
 ---------
 
-
+---------
 ![auto signin](https://www.raconteur.net/wp-content/uploads/2015/02/Time-for-technology-to-take-over-1280x720.jpg)
